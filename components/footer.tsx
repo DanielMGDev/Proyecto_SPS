@@ -11,10 +11,10 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <span className="text-2xl">📚</span>
-              <span className="font-serif text-xl font-bold">LibreBooks</span>
+              <span className="text-2xl">📱</span>
+              <span className="font-serif text-xl font-bold">NexPhone</span>
             </div>
-            <p className="text-primary-foreground/80">Actividad PSP realizada por:<br/>Jose Daniel Morales Gaitan<br/>Andrés Roberto Rengifo<br/>Guillermo Mayorga Castro<br/>Ortiz Villalobos Jessica Natalia</p>
+            <p className="text-primary-foreground/80">Actividad TSP realizada por:<br />Bedoya Valencia Juan Camilo<br />Charly Andres Correa Sanchez<br />Sergio Granada Carrera<br />Jose Morales Gaitan<br />Daniel Fernando Rendón Ramírez</p>
           </div>
 
           {/* Navigation */}
@@ -32,8 +32,18 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="#" className="hover:text-primary-foreground transition">
-                  Categorías
+                <Link href="/browse" className="hover:text-primary-foreground transition">
+                  Catálogo
+                </Link>
+              </li>
+              <li>
+                <Link href="/login" className="hover:text-primary-foreground transition">
+                  Iniciar Sesión
+                </Link>
+              </li>
+              <li>
+                <Link href="/register" className="hover:text-primary-foreground transition">
+                  Registrarse
                 </Link>
               </li>
             </ul>
@@ -82,7 +92,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center text-primary-foreground/60">
-          <p>&copy; 2025 LibreBooks. Todos los derechos reservados.</p>
+          <p>&copy; 2025 NexPhone. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>

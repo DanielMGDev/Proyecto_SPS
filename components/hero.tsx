@@ -7,10 +7,10 @@ export function Hero() {
   return (
     <section className="relative py-24 md:py-32 px-4 md:px-8 bg-primary text-primary-foreground">
       <div className="max-w-4xl mx-auto text-center">
-        <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight">Portal de Libros Estudiantiles</h1>
+        <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight">Catálogo de Celulares</h1>
         <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto opacity-90">
-          Accede a nuestro catálogo completo de libros de texto, guías didácticas y material educativo. Adquisición
-          rápida y segura para tu institución.
+          Descubre los últimos smartphones de gama alta, gama media y plegables. Compra rápida, segura y con envío
+          inmediato.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link href="#featured">
@@ -23,7 +23,7 @@ export function Hero() {
             variant="outline"
             className="border-primary-foreground text-primary-foreground hover:bg-white/20 bg-transparent"
           >
-            Ver Programas
+            Ver Ofertas
           </Button>
         </div>
       </div>

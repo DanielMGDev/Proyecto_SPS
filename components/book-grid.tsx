@@ -1,20 +1,10 @@
 "use client"
 
 import { BookCard } from "./book-card"
-
-interface Book {
-  id: string
-  title: string
-  author: string
-  price: number
-  category: string
-  image: string
-  rating: number
-  description: string
-}
+import type { Phone } from "@/lib/phones"
 
 interface BookGridProps {
-  books: Book[]
+  books: Phone[]
 }
 
 export function BookGrid({ books }: BookGridProps) {

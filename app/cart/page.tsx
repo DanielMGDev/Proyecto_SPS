@@ -39,7 +39,7 @@ export default function CartPage() {
                     />
                     <div className="flex-1">
                       <h3 className="font-serif font-bold text-lg text-foreground">{item.title}</h3>
-                      <p className="text-muted-foreground">{item.author}</p>
+                      <p className="text-muted-foreground">{item.brand}</p>
                       <p className="text-primary font-bold mt-2">${item.price}</p>
                       <div className="flex items-center gap-2 mt-4">
                         <Button size="sm" variant="outline" onClick={() => updateQuantity(item.id, item.quantity - 1)}>

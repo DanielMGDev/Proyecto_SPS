@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono, Playfair_Display, Lora } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { CartProvider } from "@/contexts/cart-context"
+import { AuthProvider } from "@/contexts/auth-context"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
@@ -11,8 +12,8 @@ const _playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playf
 const _lora = Lora({ subsets: ["latin"], variable: "--font-lora" })
 
 export const metadata: Metadata = {
-  title: "Portal Educativo - Librería del Colegio",
-  description: "Adquisición de libros estudiantiles y material didáctico para tu institución educativa",
+  title: "NexPhone - Catálogo de Celulares",
+  description: "Catálogo de smartphones de última generación con compra rápida y segura",
   generator: "v0.app",
 }
 
@@ -22,9 +23,11 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es">
+    <html lang="es" suppressHydrationWarning>
       <body className={`font-lora antialiased ${_playfair.variable} ${_lora.variable}`}>
-        <CartProvider>{children}</CartProvider>
+        <AuthProvider>
+          <CartProvider>{children}</CartProvider>
+        </AuthProvider>
         <Analytics />
       </body>
     </html>

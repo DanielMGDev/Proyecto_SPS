@@ -8,7 +8,7 @@ export interface CartItem {
   price: number
   quantity: number
   image: string
-  author: string
+  brand: string
 }
 
 interface CartContextType {

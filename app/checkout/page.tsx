@@ -2,8 +2,9 @@
 
 import type React from "react"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { useCart } from "@/contexts/cart-context"
+import { useAuth } from "@/contexts/auth-context"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
@@ -15,6 +16,7 @@ import { useRouter } from "next/navigation"
 
 export default function CheckoutPage() {
   const { items, total, clearCart } = useCart()
+  const { user } = useAuth()
   const router = useRouter()
   const [orderPlaced, setOrderPlaced] = useState(false)
   const [formData, setFormData] = useState({
@@ -29,6 +31,18 @@ export default function CheckoutPage() {
     cardExpiry: "",
     cardCvc: "",
   })
+
+  useEffect(() => {
+    if (user) {
+      setFormData((prev) => ({
+        ...prev,
+        firstName: prev.firstName || user.firstName,
+        lastName: prev.lastName || user.lastName,
+        email: prev.email || user.email,
+        phone: prev.phone || user.phone,
+      }))
+    }
+  }, [user])
 
   const [errors, setErrors] = useState<Record<string, string>>({})
 

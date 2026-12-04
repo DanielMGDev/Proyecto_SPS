@@ -1,6 +1,9 @@
 {
-  "/book/[id]/page": "app/book/[id]/page.js",
+  "/browse/page": "app/browse/page.js",
   "/cart/page": "app/cart/page.js",
   "/checkout/page": "app/checkout/page.js",
-  "/page": "app/page.js"
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/phone/[id]/page": "app/phone/[id]/page.js",
+  "/register/page": "app/register/page.js"
 }
