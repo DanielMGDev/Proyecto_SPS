@@ -63,32 +63,11 @@ export function Footer() {
                   Términos
                 </Link>
               </li>
-              <li>
-                <Link href="#" className="hover:text-primary-foreground transition">
-                  Contacto
-                </Link>
-              </li>
+
             </ul>
           </div>
 
-          {/* Contact */}
-          <div>
-            <h4 className="font-serif font-bold mb-4">Contacto</h4>
-            <div className="space-y-3 text-primary-foreground/80">
-              <div className="flex items-center gap-2">
-                <Mail className="h-4 w-4" />
-                <span>Clase_PSP@poligran.edu.co</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Phone className="h-4 w-4" />
-                <span>+57 3115696541</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <MapPin className="h-4 w-4" />
-                <span>Colombia, Politecnico</span>
-              </div>
-            </div>
-          </div>
+
         </div>
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center text-primary-foreground/60">
